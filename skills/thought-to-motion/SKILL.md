@@ -216,6 +216,10 @@ Deliver that copy for posting and keep the high-bitrate master as the archive. M
 The video keeps 1-2 quiet seconds after the last spoken word (prep keeps that tail), so the last word is never clipped.
 Before any draft goes to the user: `render.py captions <job>` makes one still per caption from the draft (the caption
 band, numbered); look at every tile for overlap, and run it again after every caption change.
+Then run the **draft checklist** (references/draft-checklist.md) in full: story brief and stand-alone test, the
+user's music rule, no repeated visuals, no cut words, slide videos as one video, a full watch, the independent
+reviewer, and a one-line "Draft checks" hand-off. A failed check means fix and run again, never send and explain.
+When the user rejects a draft, add the check that would have caught it to that file in the same session.
 With `"bumpers"` in the plan, render.py joins opener -> intro -> video -> outro (scripts/bumpers.py), shifts the .srt
 files by the opener + intro length, and stops if sound and picture are out of sync (see Opener, intro and outro).
 
